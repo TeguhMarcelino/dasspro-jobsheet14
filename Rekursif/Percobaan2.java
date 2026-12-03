@@ -13,7 +13,7 @@ public class Percobaan2 {
         for (int i = 0; i<y-1; i++) {
             System.out.print("x"+x);
         }
-        System.out.print(" = ");
+        System.out.print("x1 = ");
 
     }
 
