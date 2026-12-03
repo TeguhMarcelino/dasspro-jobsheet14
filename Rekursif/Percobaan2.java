@@ -8,12 +8,12 @@ public class Percobaan2 {
             return (x* hitungPangkat(x, y-1));
         }
     }
-    static String print(int x, int y) {
+    static void print(int x, int y) {
         System.out.print(x);
         for (int i = 0; i<y-1; i++) {
             System.out.print("x"+x);
         }
-        System.out.print(": ");
+        System.out.print(" = ");
 
     }
 
